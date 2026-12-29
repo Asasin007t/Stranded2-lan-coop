@@ -1,0 +1,6 @@
+*.log
+*.sav
+*.tmp
+_coop_*.s2
+build/
+StrandedII_Coop_Build.zip
